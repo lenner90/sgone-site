@@ -50,11 +50,16 @@
   <p>If you turn on MRT disruption alerts, your phone gets a notification ID from Google's Firebase Cloud Messaging (and, on iPhone, Apple's push service) and signs up for the lines you choose. When a line is disrupted or back to normal, our server sends one message for that line, and Google and Apple deliver it to the phones signed up for it. Our server does not store notification IDs, and the messages contain only line status.</p>
   <p>You can turn alerts off any time in More &rarr; <strong>Notifications</strong>, or in your phone's settings.</p>
 
+  <h2>Crowd reports</h2>
+  <p>If you post a checkpoint crowd report, our server stores the nickname you chose, the checkpoint, direction and crowd level, your note and your photo, with your anonymous account ID. Other users see the post (not the ID). Photos are resized and their location data removed on your phone before upload. Each post is checked automatically, including by an AI service (Google Gemini through OpenRouter), and may be reviewed by us. Posts, photos, reports and one-tap updates are deleted after 24 hours. If a device is banned for breaking the <a href="crowd-terms.html">community terms</a>, its anonymous ID is kept so it can't post again.</p>
+
   <h2>Services we use</h2>
   <ul>
     <li><strong>Supabase</strong> hosts our server.</li>
     <li><strong>OneMap</strong> (Singapore Land Authority) handles address search and public transport routes.</li>
     <li><strong>Google Routes</strong> calculates drive times. It receives the start and end points of the trip.</li>
+    <li><strong>OpenRouter</strong> and <strong>Google Gemini</strong> check crowd reports for harmful content. They receive the post and its photo.</li>
+    <li><strong>Telegram</strong> delivers crowd reports that need a manual look to us.</li>
     <li><strong>Firebase Cloud Messaging</strong> (Google) and <strong>Apple Push Notification service</strong> deliver MRT alerts, if you turn them on.</li>
     <li><strong>LTA DataMall</strong> and <strong>data.gov.sg</strong> provide bus, MRT, carpark, checkpoint and weather data. Our server fetches this data on its own; your details are not sent to them.</li>
   </ul>
